@@ -16,6 +16,8 @@ Should be defined in json
   }
  }
 ```
+or
+```
 {
  "url": "file://lgm/uvcdat/2015-01-26/sample_data/clt.nc", 
  "id": "clt", 
@@ -45,7 +47,7 @@ or
  "url": "file://lgm/uvcdat/2015-01-26/sample_data/clt.nc", 
  "id": "clt"
 }
-
+```
 url: where to get data from. URL should be enough to determine how to get it 
 id: var in file
 domain (optional): domain to restrict data to. can be string pointing to domain name or json of domain
