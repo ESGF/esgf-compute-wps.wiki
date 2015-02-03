@@ -1,9 +1,6 @@
 # domains
 should be in json
 
-# Variables
-
-Should be defined in json
 ```
 { "id: "global_GMT",
   "longitude": {
@@ -16,7 +13,10 @@ Should be defined in json
   }
  }
 ```
-or
+# Variables
+
+Should be defined in json
+
 ```
 {
  "url": "file://lgm/uvcdat/2015-01-26/sample_data/clt.nc", 
