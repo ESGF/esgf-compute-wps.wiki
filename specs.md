@@ -1,5 +1,5 @@
-# Specification for ESGF-CWT Compute API
-## Format
+Specification for ESGF-CWT Compute API
+# Format
 current version: 1.0
 prefered format is JSON but we should probably support xml as well.
 
