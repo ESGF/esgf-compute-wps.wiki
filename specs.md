@@ -4,7 +4,7 @@ current version: 1.0
 prefered format is JSON but we should probably support xml as well.
 
 # Types/Keys
-## domains
+## domain
 ### JSON
 #### Required attributes
 'id': representing the domain described
@@ -47,7 +47,7 @@ Negative indices are ok
 ```
 ### XML
 To be added
-## Variables
+## variable
 ### JSON
 #### Required attributes
 "version" : 1.0 # version api used
