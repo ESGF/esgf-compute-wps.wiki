@@ -9,7 +9,7 @@ prefered format is JSON but we should probably support xml as well.
 #### Required attributes
 'id': representing the domain described
 
-'dimensions': {} # a dictionary of the dimensions covered by this domain.
+'dimension': {} # a sequence of dictionaries for each of the dimensions covered by this domain.
 
 the keys of the dimensions attribute are the dimension "id" in this variable similar to NetCDF
 
