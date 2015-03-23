@@ -71,7 +71,7 @@ Also should we use: "uri":"esgf://1234" to link to an ESGF dataset id ?
 #### Example
 ```
 {
- "url": "file://lgm/uvcdat/2015-01-26/sample_data/clt.nc", 
+ "uri": "file://lgm/uvcdat/2015-01-26/sample_data/clt.nc", 
  "id": "clt", 
  "version" : 1.0
 }
@@ -79,7 +79,7 @@ Also should we use: "uri":"esgf://1234" to link to an ESGF dataset id ?
 or 
 ```
 {
- "url": "file://lgm/uvcdat/2015-01-26/sample_data/clt.nc", 
+ "uri": "file://lgm/uvcdat/2015-01-26/sample_data/clt.nc", 
  "id": "clt",
  "version" : 1.0 
 }
@@ -87,7 +87,7 @@ or
 or 
 ```
 {
- "url": "file://lgm/uvcdat/2015-01-26/sample_data/clt.nc", 
+ "uri": "file://lgm/uvcdat/2015-01-26/sample_data/clt.nc", 
  "id": "clt",
  "version" : 1.0
 }
